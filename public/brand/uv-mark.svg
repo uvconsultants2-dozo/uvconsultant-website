@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 1300 700" role="img" aria-label="UV Consultants"><defs>
+<linearGradient id="n" x1="80" y1="240" x2="380" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#06365A"/><stop offset="1" stop-color="#072A4A"/></linearGradient>
+<linearGradient id="r" x1="545" y1="240" x2="480" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#05294A"/><stop offset=".42" stop-color="#064468"/><stop offset=".68" stop-color="#0A7F8A"/><stop offset="1" stop-color="#14B5AC"/></linearGradient>
+<linearGradient id="a" x1="640" y1="240" x2="900" y2="750" gradientUnits="userSpaceOnUse"><stop stop-color="#00DDB3"/><stop offset=".42" stop-color="#02A8AE"/><stop offset=".76" stop-color="#06628C"/><stop offset="1" stop-color="#043A6B"/></linearGradient>
+<linearGradient id="b" x1="950" y1="560" x2="1150" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#053A5C"/><stop offset=".12" stop-color="#053A5C"/><stop offset=".6" stop-color="#0A8A94"/><stop offset="1" stop-color="#0BB5A6"/></linearGradient>
+</defs>
+<path fill="url(#r)" d="M470 264Q470 240 494 240H560L625 372V520C625 655 535 760 400 760H325C390 715 425 665 446 608C462 582 470 550 470 515Z"/>
+<path fill="url(#n)" d="M80 240H237V515C237 588 290 640 357 640C393 640 424 630 447 607C427 665 390 716 332 760H315C178 760 80 655 80 520Z"/>
+<path fill="url(#b)" d="M1238 250H1104Q1071 250 1055 281L912 562C935 607 975 648 1026 664L1046 628Z"/>
+<path fill="url(#a)" d="M545 240H698C745 240 768 265 787 303L912 562C935 607 975 648 1026 664L1006 700C985 738 955 754 905 754C855 754 825 737 803 696L622 368C602 328 578 268 545 240Z"/>
+<g fill="#0FB5A3"><rect x="1170" y="174" width="42" height="46" rx="12" transform="rotate(-20 1191 197)"/><rect x="1220" y="140" width="40" height="42" rx="11" transform="rotate(28 1240 161)"/><rect x="1288" y="103" width="48" height="50" rx="12" transform="rotate(32 1312 128)"/><rect x="1240" y="212" width="42" height="42" rx="11" transform="rotate(12 1261 233)"/></g></svg>
