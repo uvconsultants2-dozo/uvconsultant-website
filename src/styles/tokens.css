@@ -1,0 +1,39 @@
+:root {
+  /* Brand */
+  --navy: #101b2b;
+  --forest: #123c35;
+  --teal: #38d6b0;
+  --white: #ffffff;
+  --light: #f4f6f8;
+  --body: #465466;
+  --border: #e3e8ec;
+
+  /* Derived from the logo and the homepage reference */
+  --teal-deep: #0a7f74; /* teal that passes AA as text on white */
+  --teal-mid: #12a594;
+  --mint: #e0f6f1;
+  --navy-line: rgba(255, 255, 255, 0.14);
+  --on-navy: #b9c6d3;
+
+  /* Type */
+  --display: "Manrope Variable", "Manrope", system-ui, sans-serif;
+  --text: "Inter Variable", "Inter", system-ui, sans-serif;
+  --h1: clamp(2.35rem, 3.92vw, 4.7rem);
+  --h2: clamp(1.95rem, 3.2vw, 3.35rem);
+  --h3: clamp(1.3rem, 1.7vw, 1.7rem);
+  --lead: clamp(1.06rem, 1.25vw, 1.28rem);
+
+  /* Space */
+  --gutter: clamp(1.25rem, 6.1vw, 5.5rem);
+  --max: 82rem;
+  --section: clamp(4.5rem, 9vw, 8.5rem);
+  --header: 5.25rem;
+
+  /* The V: every diagonal on the site leans at this ratio (run / rise) */
+  --lean: 0.53;
+
+  --ease: cubic-bezier(0.22, 0.7, 0.2, 1);
+}
+@media (max-width: 900px) {
+  :root { --header: 4.25rem; }
+}
