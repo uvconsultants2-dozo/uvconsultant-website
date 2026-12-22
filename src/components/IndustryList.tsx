@@ -22,7 +22,7 @@ export function IndustryList() {
         ))}
       </ul>
       <div className="ind-photo" aria-hidden="true">
-        {industries.map((item, n) => <Image key={item.id} src={item.image} alt="" fill sizes="(max-width: 760px) 1px, 48vw" className={n === on ? "on" : ""} />)}
+        {industries.map((item, n) => <Image key={item.id} src={item.image} alt="" fill sizes="(max-width: 760px) 1px, (max-width: 1100px) 120vw, 75vw" className={n === on ? "on" : ""} />)}
       </div>
     </div>
   );
